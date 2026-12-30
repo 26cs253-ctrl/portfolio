@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NITHINRAJ B N | CSE student and developer</title>
+<meta name="description" content="Portfolio of NITHINRAJ B N, a CSE student at KPRIET interested in app development, software development, cybersecurity and design.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23102a43'/><circle cx='16' cy='16' r='6' fill='%232cc5b3'/></svg>">
+<style>
+:root{color-scheme:light;--bg:#f7fafc;--card:#fff;--ink:#102a43;--soft:#486581;--accent:#0b7a70;--on:#fff;--line:#d9e2ec}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1b2a;--card:#132639;--ink:#f0f4f8;--soft:#b3c5d7;--accent:#4fd1c1;--on:#08211e;--line:#29425a}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(100% - 2rem,62rem);margin:auto}
+a{color:var(--accent);overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--card);padding:.5rem;z-index:3}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.1rem;padding:.8rem 0;font-size:.95rem}
+nav a{text-decoration:none;color:var(--ink)}nav a:hover{color:var(--accent)}
+nav .home{font-weight:700;margin-right:auto}
+.hero{display:grid;gap:2rem;padding:3.5rem 0}
+h1{font-size:clamp(2.1rem,7vw,3.6rem);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:1.7rem;margin-bottom:1rem}
+h3{font-size:1.1rem}
+p{max-width:65ch}
+.lead{color:var(--soft);margin:1rem 0 1.5rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on);border:2px solid var(--accent);border-radius:6px;padding:.65rem 1.2rem;text-decoration:none;font-weight:600;margin:0 .5rem .5rem 0}
+.btn.alt{background:none;color:var(--accent)}
+.code{background:#08131f;color:#d9f7f2;border-radius:10px;padding:1.2rem;min-width:0}
+pre{font:.9rem/1.7 ui-monospace,Consolas,monospace;white-space:pre-wrap;min-height:12rem}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem}
+.dot{width:12px;height:12px;border-radius:50%;background:#4fd1c1;animation:ping 1.6s ease-out 3}
+@keyframes ping{from{box-shadow:0 0 0 0 #4fd1c1aa}to{box-shadow:0 0 0 14px #4fd1c100}}
+.code button{background:none;color:#d9f7f2;border:1px solid #6b8299;border-radius:4px;padding:.25rem .7rem;cursor:pointer}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.project{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:8px;padding:1.5rem}
+.project h3{font-size:1.4rem}
+.project .grid{margin-top:1.2rem}
+ul{padding-left:1.2rem}
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--soft);font-size:.9rem}
+@media (min-width:50rem){.hero{grid-template-columns:1.2fr 1fr;align-items:center}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dot{animation:none}}
+#intro{position:fixed;inset:0;z-index:10;background:#08131f;color:#d9f7f2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:1.5rem;text-align:center;font-family:ui-monospace,Consolas,monospace;transition:opacity .4s}
+#intro[hidden]{display:none}#intro.out{opacity:0;pointer-events:none}
+#intro p{opacity:0;animation:up .4s forwards}
+#intro p:nth-child(2){animation-delay:.6s;font-size:clamp(1.6rem,7vw,3rem);font-weight:700}
+#intro p:nth-child(3){animation-delay:1.2s}
+.load{width:min(16rem,70vw);height:4px;background:#29425a}.load i{display:block;height:100%;background:#4fd1c1;animation:fill 2.6s linear forwards}
+#enter{background:none;color:#d9f7f2;border:1px solid #6b8299;border-radius:4px;padding:.5rem 1.2rem;cursor:pointer}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fill{from{width:0}to{width:100%}}
+</style>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Introduction" hidden>
+  <p>&gt; starting portfolio...</p>
+  <p>NITHINRAJ B N</p>
+  <p>App development · Software · Cybersecurity · Design</p>
+  <div class="load" aria-hidden="true"><i></i></div>
+  <button id="enter" type="button">Skip intro</button>
+</div>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="home" href="#home">NITHINRAJ B N</a>
+<a href="#about">About</a><a href="#skills">Skills</a><a href="#project">Project</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+</nav></header>
+
+<main id="main" class="wrap">
+<div class="hero" id="home">
+  <div>
+    <h1>I build software that meets the real world.</h1>
+    <p class="lead">I’m NITHINRAJ B N, a Computer Science and Engineering student at KPRIET, looking toward internships and placements in software, apps, cybersecurity and design.</p>
+    <a class="btn" href="mailto:nr07nithinraj@gmail.com">Email me</a>
+    <a class="btn alt" href="#project">See my project</a>
+  </div>
+  <div class="code">
+    <div class="bar"><span class="dot" aria-hidden="true"></span><button id="skip" type="button" hidden>Skip animation</button></div>
+    <pre aria-hidden="true" id="typed">student = "NITHINRAJ B N"
+college = "KPRIET"
+skills = ["C", "Python", "Java"]
+interests = ["apps", "security", "design"]
+
+print("Ready to learn and build")</pre>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m a CSE student in the 2026–2030 batch. In a five-member hackathon team, I wired sensors and wrote Python code for a Theft Detection System. I’m building my knowledge through courses in cybersecurity, AI and AWS, and I want to apply it in app and software development.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills and strengths</h2>
+  <div class="grid">
+    <div><h3>Programming</h3><ul><li>C</li><li>Python</li><li>Java</li></ul></div>
+    <div><h3>Design and hardware</h3><ul><li>Software design</li><li>Sensor wiring</li></ul></div>
+    <div><h3>How I work</h3><ul><li>Hands-on builder</li><li>Team player</li><li>Keen to learn</li></ul></div>
+  </div>
+</section>
+
+<section id="project">
+  <h2>Project</h2>
+  <article class="project">
+    <h3>Theft Detection System</h3>
+    <p>A hackathon project for detecting theft in homes, shops, offices and similar places.</p>
+    <div class="grid">
+      <div><h3>The challenge</h3><p>Theft is a risk for homes and businesses. Our team set out to detect it.</p></div>
+      <!-- EDIT: add what the mobile part does -->
+      <div><h3>The approach</h3><p>The system brings together sensors, Python and a mobile phone.</p></div>
+      <div><h3>My role</h3><p>In a team of five, I wired the sensors and wrote the Python code.</p></div>
+      <div><h3>Recognition</h3><p>Certificate, Fusion Hackathon, 4 December 2026.</p></div>
+    </div>
+  </article>
+</section>
+
+<section id="certificates">
+  <h2>Certificates and activities</h2>
+  <div class="grid">
+    <div><h3>Courses</h3><ul>
+      <li>Introduction to Cybersecurity, Cisco</li>
+      <li>AI Fundamentals, IBM</li>
+      <!-- EDIT: replace with the exact course title on your AWS certificate -->
+      <li>AWS Training and Certification</li>
+    </ul></div>
+    <div><h3>Activities</h3><ul><li>National Service Scheme (NSS)</li><li>AI tools workshop</li></ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get in touch</h2>
+  <p>Have an internship, placement opportunity or project in mind? I’d like to hear from you.</p>
+  <ul>
+    <li>Email: <a href="mailto:nr07nithinraj@gmail.com">nr07nithinraj@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/nithinraj-b-n-317b58432">LinkedIn profile</a></li>
+    <li><a href="https://github.com/26cs253-ctrl">GitHub profile</a></li>
+  </ul>
+</section>
+</main>
+<footer><div class="wrap">NITHINRAJ B N</div></footer>
+
+<script>
+const box = document.getElementById('typed');
+const skip = document.getElementById('skip');
+const full = box.textContent;
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let i = 0;
+  box.textContent = '';
+  skip.hidden = false;
+  const finish = () => { clearInterval(timer); box.textContent = full; skip.hidden = true; };
+  const timer = setInterval(() => {
+    box.textContent = full.slice(0, ++i);
+    if (i >= full.length) finish();
+  }, 25);
+  skip.addEventListener('click', finish);
+}
+const intro = document.getElementById('intro');
+if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const rest = document.querySelectorAll('body > header, body > main, body > footer, body > a');
+  const enter = document.getElementById('enter');
+  intro.hidden = false;
+  rest.forEach(el => el.inert = true);
+  enter.focus();
+  let done = false;
+  const close = () => {
+    if (done) return;
+    done = true;
+    rest.forEach(el => el.inert = false);
+    intro.classList.add('out');
+    setTimeout(() => intro.hidden = true, 400);
+  };
+  enter.addEventListener('click', close);
+  addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  setTimeout(close, 2800);
+}
+</script>
+</body>
+</html>
